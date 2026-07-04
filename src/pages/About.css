@@ -1,0 +1,607 @@
+/* About Page Styles */
+.about-page {
+  padding-top: 0;
+}
+
+/* Company Profile Section */
+.company-profile {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.profile-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.profile-header {
+  margin-bottom: 40px;
+}
+
+.profile-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.profile-label::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.profile-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.profile-text {
+  max-width: 1000px;
+}
+
+.profile-text p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Vision Mission Values Section */
+.vision-mission-values {
+  padding: 70px 0;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.vmv-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 48, 77, 0.88) 0%,
+    rgba(44, 62, 80, 0.88) 100%
+  );
+  z-index: 1;
+}
+
+.vmv-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.vmv-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.vmv-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ed6d1d;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.vmv-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.vmv-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.vmv-card-modern {
+  background: white;
+  border-radius: 12px;
+  padding: 30px 35px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  border-left: 5px solid #ed6d1d;
+}
+
+.vmv-card-modern:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+
+.vmv-card-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.vmv-icon-modern {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ed6d1d 0%, #d45f18 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(237, 109, 29, 0.3);
+}
+
+.vmv-card-title-modern {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a304d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.vmv-description-modern {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.7;
+  margin: 0;
+  font-weight: 500;
+  padding-left: 70px;
+}
+
+.vmv-values-card-modern {
+  padding: 30px 35px;
+}
+
+.vmv-values-card-modern .vmv-description-modern {
+  display: none;
+}
+
+.values-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-left: 70px;
+}
+
+.value-item-modern {
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(237, 109, 29, 0.08) 0%, rgba(237, 109, 29, 0.03) 100%);
+  border-radius: 8px;
+  border-top: 3px solid #ed6d1d;
+  transition: all 0.3s ease;
+}
+
+.value-item-modern:hover {
+  background: linear-gradient(135deg, rgba(237, 109, 29, 0.12) 0%, rgba(237, 109, 29, 0.06) 100%);
+  transform: translateY(-3px);
+}
+
+.value-title-modern {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1a304d;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.value-description-modern {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Why Choose Section */
+.why-choose-section {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.why-choose-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.why-choose-subtitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ed6d1d;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.why-choose-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.title-underline {
+  width: 80px;
+  height: 4px;
+  background-color: #ed6d1d;
+  margin: 0 auto;
+}
+
+.why-choose-section .features-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 60px 80px !important;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.why-choose-section .feature-card {
+  padding: 0 !important;
+  text-align: left !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+.why-choose-section .feature-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.why-choose-section .feature-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-width: 80px;
+  max-height: 80px;
+}
+
+.why-choose-section .feature-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.why-choose-section .feature-description {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+/* Core Values Section */
+.core-values {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.core-values-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.core-values-underline {
+  width: 80px;
+  height: 4px;
+  background-color: #ed6d1d;
+  margin: 0 auto 60px;
+}
+
+.core-values-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.core-value-item {
+  text-align: center;
+}
+
+.core-value-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ed6d1d;
+}
+
+.core-value-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .vision-mission-values {
+    padding: 50px 0;
+  }
+
+  .vmv-container {
+    padding: 0 30px;
+  }
+
+  .vmv-header {
+    margin-bottom: 35px;
+  }
+
+  .vmv-title {
+    font-size: 2rem;
+  }
+
+  .vmv-content-wrapper {
+    gap: 20px;
+  }
+
+  .vmv-card-modern {
+    padding: 25px 30px;
+  }
+
+  .vmv-description-modern {
+    padding-left: 70px;
+  }
+
+  .values-grid-modern {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-left: 70px;
+  }
+
+  .why-choose-section .features-grid {
+    grid-template-columns: 1fr !important;
+    gap: 40px;
+  }
+
+  .why-choose-section .feature-card {
+    text-align: center;
+  }
+
+  .why-choose-section .feature-icon {
+    margin: 0 auto 20px;
+    justify-content: center;
+  }
+
+  .why-choose-section .feature-title,
+  .why-choose-section .feature-description {
+    text-align: center;
+  }
+
+  .core-values-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .profile-title {
+    font-size: 2rem;
+  }
+
+  .why-choose-title {
+    font-size: 2.5rem;
+  }
+
+  .core-values-title {
+    font-size: 2.5rem;
+  }
+
+  .core-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .vision-mission-values {
+    padding: 60px 0;
+  }
+
+  .vmv-container {
+    padding: 0 20px;
+  }
+
+  .vmv-title {
+    font-size: 2rem;
+  }
+
+  .vmv-content-wrapper {
+    gap: 18px;
+  }
+
+  .vmv-card-modern {
+    padding: 22px 25px;
+  }
+
+  .vmv-card-header {
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+
+  .vmv-icon-modern {
+    width: 45px;
+    height: 45px;
+    font-size: 1.6rem;
+  }
+
+  .vmv-card-title-modern {
+    font-size: 1.4rem;
+  }
+
+  .vmv-description-modern {
+    font-size: 0.95rem;
+    padding-left: 60px;
+    line-height: 1.6;
+  }
+
+  .values-grid-modern {
+    padding-left: 60px;
+    gap: 12px;
+  }
+
+  .value-item-modern {
+    padding: 18px;
+  }
+
+  .feature-card {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.3rem;
+  }
+
+  .profile-title {
+    font-size: 1.8rem;
+  }
+
+  .why-choose-title {
+    font-size: 2rem;
+  }
+
+  .core-values-title {
+    font-size: 2rem;
+  }
+
+  .core-values-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .vision-mission-values {
+    padding: 35px 0;
+  }
+
+  .vmv-container {
+    padding: 0 15px;
+  }
+
+  .vmv-header {
+    margin-bottom: 25px;
+  }
+
+  .vmv-title {
+    font-size: 1.6rem;
+  }
+
+  .vmv-content-wrapper {
+    gap: 15px;
+  }
+
+  .vmv-card-modern {
+    padding: 20px 20px;
+  }
+
+  .vmv-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+  }
+
+  .vmv-icon-modern {
+    width: 40px;
+    height: 40px;
+    font-size: 1.4rem;
+  }
+
+  .vmv-card-title-modern {
+    font-size: 1.3rem;
+  }
+
+  .vmv-description-modern {
+    font-size: 0.9rem;
+    padding-left: 0;
+    line-height: 1.6;
+  }
+
+  .values-grid-modern {
+    padding-left: 0;
+    gap: 12px;
+  }
+
+  .value-item-modern {
+    padding: 15px;
+  }
+
+  .value-title-modern {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+
+  .value-description-modern {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}

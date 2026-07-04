@@ -1,0 +1,266 @@
+/* DLAs Page */
+.dlas-page {
+  padding-top: 0;
+  width: 100%;
+}
+
+/* Banner Section */
+.dlas-banner {
+  width: 100%;
+}
+
+.dlas-banner-wrapper {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  min-height: 55vh;
+}
+
+.dlas-banner-wrapper .banner-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.dlas-banner-wrapper .banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(44, 62, 80, 0.85) 0%, rgba(52, 73, 94, 0.85) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dlas-banner-wrapper .banner-heading {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.dlas-banner-wrapper .banner-content {
+  background-color: #ED6D1D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 50px;
+}
+
+.dlas-banner-wrapper .banner-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Main Content Section */
+.dlas-content {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.dlas-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.dlas-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dla-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dla-item:last-child {
+  border-bottom: none;
+}
+
+.dla-item:hover {
+  padding-left: 10px;
+  background: linear-gradient(90deg, rgba(237, 109, 29, 0.08) 0%, transparent 100%);
+}
+
+.dla-logo {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.dla-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 6px;
+}
+
+.dla-logo-fallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, #ED6D1D 0%, #d65f17 100%);
+}
+
+.dla-info {
+  flex: 1;
+}
+
+.dla-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.dla-url {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #6b7785;
+}
+
+.dla-arrow {
+  font-size: 1.2rem;
+  color: #ed6d1d;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dla-item:hover .dla-arrow {
+  opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dlas-banner-wrapper {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .dlas-banner-wrapper .banner-image {
+    min-height: 45vh;
+  }
+
+  .dlas-banner-wrapper .banner-content {
+    padding: 50px 40px;
+  }
+
+  .dlas-banner-wrapper .banner-heading {
+    font-size: 3rem;
+  }
+
+  .dlas-banner-wrapper .banner-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .dlas-banner-wrapper .banner-image {
+    min-height: 40vh;
+  }
+
+  .dlas-banner-wrapper .banner-heading {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+
+  .dlas-banner-wrapper .banner-content {
+    padding: 40px 30px;
+  }
+
+  .dlas-banner-wrapper .banner-title {
+    font-size: 2rem;
+  }
+
+  .dlas-content {
+    padding: 60px 0;
+  }
+
+  .dlas-wrapper {
+    padding: 0 25px;
+  }
+
+  .dla-name {
+    font-size: 1rem;
+  }
+
+  .dla-url {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dlas-banner-wrapper .banner-image {
+    min-height: 35vh;
+  }
+
+  .dlas-banner-wrapper .banner-heading {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .dlas-banner-wrapper .banner-content {
+    padding: 30px 20px;
+  }
+
+  .dlas-banner-wrapper .banner-title {
+    font-size: 1.5rem;
+  }
+
+  .dlas-wrapper {
+    padding: 0 20px;
+  }
+
+  .dla-item {
+    padding: 18px 0;
+    gap: 15px;
+  }
+
+  .dla-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .dla-name {
+    font-size: 0.95rem;
+  }
+
+  .dla-url {
+    font-size: 0.8rem;
+    word-break: break-all;
+  }
+}

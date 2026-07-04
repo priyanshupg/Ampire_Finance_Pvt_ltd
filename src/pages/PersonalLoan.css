@@ -1,0 +1,855 @@
+/* Personal Loan Page Styles */
+.personal-loan-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.personal-loan-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 0;
+}
+
+.personal-loan-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Banner Section */
+.personal-loan-banner {
+  position: relative;
+  width: 100%;
+}
+
+.personal-banner-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  min-height: 60vh;
+  overflow-x: hidden;
+}
+
+.personal-banner-left {
+  position: relative;
+  overflow: hidden;
+  width: 60%;
+  box-sizing: border-box;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.personal-banner-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.personal-banner-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 48, 77, 0.7) 0%,
+    rgba(26, 48, 77, 0.7) 100%
+  );
+  z-index: 1;
+}
+
+.personal-image-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.personal-banner-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  line-height: 1.1;
+  font-family: "Arial", sans-serif;
+}
+
+.personal-banner-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ED6D1D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 60px;
+  padding-right: 60px;
+  width: 40%;
+  box-sizing: border-box;
+  height: 100%;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+.personal-banner-content {
+  text-align: left;
+  color: #000;
+  width: 100%;
+  margin: 0;
+  align-self: center;
+}
+
+.personal-banner-subtitle {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  line-height: 1.2;
+  font-family: "Arial", sans-serif;
+}
+
+.personal-banner-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #000;
+  font-family: "Arial", sans-serif;
+}
+
+/* Features/Benefits Section */
+.personal-features-section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.personal-features-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.personal-features-heading {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.personal-features-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.personal-features-image-wrapper {
+  width: 100%;
+}
+
+.personal-features-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
+.personal-features-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.personal-feature-item {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.personal-feature-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.personal-feature-description {
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Eligibility and No Collateral Section */
+.personal-info-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.personal-info-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.personal-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.personal-info-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.personal-info-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.personal-info-text {
+  color: #1a1a1a;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Eligibility and Documents Section */
+.personal-eligibility-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.personal-eligibility-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.personal-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 40px;
+  border-bottom: 2px solid #e0e0e0;
+  justify-content: center;
+}
+
+.personal-tab {
+  background: none;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333333;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.personal-tab:hover {
+  color: #ed6d1d;
+}
+
+.personal-tab.active {
+  color: #ed6d1d;
+}
+
+.personal-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.personal-tab-content {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.personal-eligibility-text {
+  color: #1a1a1a;
+  line-height: 1.8;
+  font-size: 1.2rem;
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.personal-documents-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.personal-documents-card {
+  padding: 20px 0;
+}
+
+.personal-documents-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ed6d1d;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #ed6d1d;
+  padding-bottom: 15px;
+  display: inline-block;
+  line-height: 1.3;
+}
+
+.personal-documents-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.personal-documents-list li {
+  color: #1a1a1a;
+  line-height: 1.8;
+  font-size: 1rem;
+  padding-left: 25px;
+  position: relative;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.personal-documents-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.personal-documents-note {
+  color: #666;
+  font-size: 1rem;
+  font-style: italic;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Learn More Section */
+.personal-learn-more-section {
+  padding: 30px 0;
+  background: #f8f9fa;
+}
+
+.personal-learn-more-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid #e9ecef;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.personal-learn-more-content {
+  flex: 1;
+}
+
+.personal-learn-more-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.personal-learn-more-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.personal-contact-btn {
+  background: linear-gradient(135deg, #ed6d1d 0%, #d45f18 100%);
+  color: white;
+  padding: 12px 32px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(237, 109, 29, 0.3);
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.personal-contact-btn:hover {
+  background: linear-gradient(135deg, #d45f18 0%, #c05515 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(237, 109, 29, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .personal-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .personal-banner-left {
+    width: 100%;
+    min-height: 50vh;
+    position: relative;
+  }
+
+  .personal-banner-image {
+    min-height: 50vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .personal-banner-image::before {
+    z-index: 1;
+  }
+
+  .personal-image-overlay {
+    z-index: 2;
+  }
+
+  .personal-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 60px 40px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .personal-banner-title {
+    font-size: 3rem;
+  }
+
+  .personal-banner-subtitle {
+    font-size: 1.8rem;
+  }
+
+  .personal-features-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .personal-features-heading {
+    font-size: 2rem;
+  }
+
+  .personal-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .personal-eligibility-section {
+    padding: 60px 0;
+  }
+
+  .personal-eligibility-container {
+    padding: 0 30px;
+  }
+
+  .personal-documents-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .personal-learn-more-section {
+    padding: 35px 0;
+  }
+
+  .personal-learn-more-container {
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 30px;
+    gap: 30px;
+    border-radius: 15px;
+  }
+
+  .personal-contact-btn {
+    width: auto;
+    margin: 0 auto;
+  }
+
+  .personal-learn-more-content {
+    margin-bottom: 30px;
+  }
+
+  .personal-contact-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .personal-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .personal-banner-left {
+    min-height: 40vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .personal-banner-image {
+    min-height: 40vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .personal-banner-image::before {
+    z-index: 1;
+  }
+
+  .personal-image-overlay {
+    z-index: 2;
+  }
+
+  .personal-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 40px 30px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .personal-banner-title {
+    font-size: 2rem;
+  }
+
+  .personal-banner-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .personal-banner-description {
+    font-size: 0.9rem;
+  }
+
+  .personal-banner-image {
+    min-height: 35vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .personal-banner-image::before {
+    z-index: 1;
+  }
+
+  .personal-image-overlay {
+    z-index: 2;
+  }
+
+  .personal-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 30px 20px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .personal-features-section {
+    padding: 60px 0;
+  }
+
+  .personal-features-container {
+    padding: 0 25px;
+  }
+
+  .personal-features-heading {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+
+  .personal-info-section {
+    padding: 60px 0;
+  }
+
+  .personal-info-container {
+    padding: 0 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .personal-banner-left {
+    min-height: 35vh;
+  }
+
+  .personal-banner-image {
+    min-height: 35vh;
+  }
+
+  .personal-banner-right {
+    padding: 30px 20px;
+  }
+
+  .personal-banner-title {
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+  }
+
+  .personal-banner-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .personal-banner-description {
+    font-size: 0.85rem;
+  }
+
+  .personal-features-section {
+    padding: 40px 0;
+  }
+
+  .personal-features-container {
+    padding: 0 20px;
+  }
+
+  .personal-features-heading {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .personal-feature-item {
+    padding: 20px;
+  }
+
+  .personal-feature-title {
+    font-size: 1.2rem;
+  }
+
+  .personal-feature-description {
+    font-size: 1rem;
+  }
+
+  .personal-info-section {
+    padding: 40px 0;
+  }
+
+  .personal-info-container {
+    padding: 0 20px;
+  }
+
+  .personal-info-card {
+    padding: 30px 20px;
+  }
+
+  .personal-info-title {
+    font-size: 1.5rem;
+  }
+
+  .personal-info-text {
+    font-size: 1rem;
+  }
+
+  .personal-eligibility-section {
+    padding: 50px 0;
+  }
+
+  .personal-eligibility-container {
+    padding: 0 25px;
+  }
+
+  .personal-tabs {
+    margin-bottom: 30px;
+  }
+
+  .personal-tab {
+    font-size: 1rem;
+    padding: 15px 25px;
+  }
+
+  .personal-tab-content {
+    padding: 40px 25px;
+  }
+
+  .personal-eligibility-text {
+    font-size: 1.1rem;
+  }
+
+  .personal-documents-title {
+    font-size: 1.3rem;
+  }
+
+  .personal-documents-list li {
+    font-size: 0.95rem;
+  }
+
+  .personal-learn-more-section {
+    padding: 30px 0;
+  }
+
+  .personal-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  .personal-learn-more-title {
+    font-size: 2rem;
+  }
+
+  .personal-learn-more-text {
+    font-size: 1.1rem;
+  }
+
+  .personal-contact-btn {
+    padding: 15px 35px;
+    font-size: 1rem;
+  }
+
+  .personal-eligibility-section {
+    padding: 40px 0;
+  }
+
+  .personal-eligibility-container {
+    padding: 0 20px;
+  }
+
+  .personal-tabs {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+
+  .personal-tab {
+    width: 100%;
+    max-width: 280px;
+    margin-bottom: 10px;
+  }
+
+  .personal-tab.active::after {
+    width: 50%;
+    left: 25%;
+  }
+
+  .personal-tab-content {
+    padding: 30px 20px;
+  }
+
+  .personal-eligibility-text {
+    font-size: 1rem;
+  }
+
+  .personal-documents-title {
+    font-size: 1.1rem;
+  }
+
+  .personal-documents-list li {
+    font-size: 0.9rem;
+  }
+
+  .personal-learn-more-section {
+    padding: 25px 0;
+  }
+
+  .personal-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    border-radius: 15px;
+  }
+
+  .personal-learn-more-title {
+    font-size: 1.2rem;
+  }
+
+  .personal-learn-more-text {
+    font-size: 0.85rem;
+  }
+
+  .personal-contact-btn {
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    font-size: 0.8rem;
+  }
+
+  .personal-learn-more-text {
+    font-size: 1rem;
+  }
+
+  .personal-contact-btn {
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 0.95rem;
+  }
+}

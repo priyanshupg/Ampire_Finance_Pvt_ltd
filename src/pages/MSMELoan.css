@@ -1,0 +1,1090 @@
+/* MSME Loan Page Styles */
+.msme-loan-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.msme-loan-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 0;
+}
+
+.msme-loan-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Banner Section */
+.msme-loan-banner {
+  position: relative;
+  width: 100%;
+}
+
+.msme-banner-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  min-height: 60vh;
+  overflow-x: hidden;
+}
+
+.msme-banner-left {
+  position: relative;
+  overflow: hidden;
+  width: 60%;
+  box-sizing: border-box;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.msme-banner-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.msme-banner-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 48, 77, 0.7) 0%,
+    rgba(26, 48, 77, 0.7) 100%
+  );
+  z-index: 1;
+}
+
+.msme-image-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.msme-banner-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  line-height: 1.1;
+  font-family: "Arial", sans-serif;
+}
+
+.msme-banner-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ed6d1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 60px;
+  padding-right: 60px;
+  width: 40%;
+  box-sizing: border-box;
+  height: 100%;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+.msme-banner-content {
+  text-align: left;
+  color: white;
+  width: 100%;
+  margin: 0;
+  align-self: center;
+}
+
+.msme-banner-subtitle {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  line-height: 1.2;
+  font-family: "Arial", sans-serif;
+}
+
+.msme-banner-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: white;
+  font-family: "Arial", sans-serif;
+}
+
+/* Features/Benefits Section */
+.msme-features-section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.msme-features-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.msme-features-heading {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.msme-features-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.msme-features-image-wrapper {
+  width: 100%;
+  max-width: 90%;
+}
+
+.msme-features-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: none;
+  display: block;
+  object-fit: cover;
+}
+
+.msme-features-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.msme-feature-item {
+  background: transparent;
+  padding: 0;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #b0b0b0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.msme-feature-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.msme-feature-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+}
+
+.msme-feature-description {
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Additional Features Section */
+.msme-additional-features-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.msme-additional-features-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.msme-additional-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.msme-additional-feature-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.msme-additional-feature-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.msme-additional-feature-description {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Flexible Repayment Options Section */
+.msme-repayment-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.msme-repayment-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.msme-repayment-features {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.msme-repayment-feature-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.msme-repayment-icon {
+  flex-shrink: 0;
+}
+
+.msme-icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #2c3e50;
+}
+
+.msme-icon-circle svg {
+  width: 28px;
+  height: 28px;
+}
+
+.msme-rupee-icon {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3e50;
+  line-height: 1;
+}
+
+.msme-repayment-feature-content {
+  flex: 1;
+}
+
+.msme-repayment-feature-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.msme-repayment-feature-description {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Advantages Section */
+.msme-advantages-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.msme-advantages-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.msme-advantages-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.msme-advantages-divider {
+  width: 100px;
+  height: 3px;
+  background-color: #ed6d1d;
+  margin: 0 auto 30px;
+}
+
+.msme-advantages-intro {
+  font-size: 1.2rem;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.msme-advantages-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.msme-advantage-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px;
+}
+
+.msme-advantage-arrow {
+  color: #ed6d1d;
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.msme-advantage-text {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Eligibility and Documents Section */
+.msme-eligibility-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.msme-eligibility-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.msme-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 40px;
+  border-bottom: 2px solid #e0e0e0;
+  justify-content: center;
+}
+
+.msme-tab {
+  background: none;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.msme-tab:hover {
+  color: #ed6d1d;
+}
+
+.msme-tab.active {
+  color: #ed6d1d;
+}
+
+.msme-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.msme-tab-content {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.msme-eligibility-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.msme-eligibility-list li {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  padding-left: 30px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.msme-eligibility-list li::before {
+  content: "•";
+  color: #ed6d1d;
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.msme-documents-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.msme-documents-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.msme-documents-list li {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1rem;
+  padding-left: 25px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.msme-documents-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Learn More Section */
+.msme-learn-more-section {
+  padding: 30px 0;
+  background: #f8f9fa;
+}
+
+.msme-learn-more-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid #e9ecef;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.msme-learn-more-content {
+  flex: 1;
+}
+
+.msme-learn-more-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.msme-learn-more-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.msme-contact-btn {
+  background: linear-gradient(135deg, #ed6d1d 0%, #d45f18 100%);
+  color: white;
+  padding: 12px 32px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(237, 109, 29, 0.3);
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.msme-contact-btn:hover {
+  background: linear-gradient(135deg, #d45f18 0%, #c05515 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(237, 109, 29, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .msme-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .msme-banner-left {
+    width: 100%;
+    min-height: 50vh;
+    position: relative;
+  }
+
+  .msme-banner-image {
+    min-height: 50vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .msme-banner-image::before {
+    z-index: 1;
+  }
+
+  .msme-image-overlay {
+    z-index: 2;
+  }
+
+  .msme-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 60px 40px;
+    background-color: #ed6d1d;
+    bottom: auto;
+  }
+
+  .msme-banner-title {
+    font-size: 2.5rem;
+  }
+
+  .msme-banner-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .msme-banner-subtitle {
+    font-size: 1.8rem;
+  }
+
+  .msme-features-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .msme-features-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .msme-features-heading {
+    font-size: 2rem;
+  }
+
+  .msme-additional-features-section {
+    padding: 60px 0;
+  }
+
+  .msme-additional-features-container {
+    padding: 0 30px;
+  }
+
+  .msme-additional-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .msme-repayment-section {
+    padding: 60px 0;
+  }
+
+  .msme-repayment-container {
+    padding: 0 30px;
+  }
+
+  .msme-advantages-section {
+    padding: 60px 0;
+  }
+
+  .msme-advantages-container {
+    padding: 0 30px;
+  }
+
+  .msme-advantages-list {
+    grid-template-columns: 1fr;
+  }
+
+  .msme-eligibility-section {
+    padding: 60px 0;
+  }
+
+  .msme-eligibility-container {
+    padding: 0 30px;
+  }
+
+  .msme-learn-more-section {
+    padding: 35px 0;
+  }
+
+  .msme-learn-more-container {
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 30px;
+    gap: 30px;
+    border-radius: 15px;
+  }
+
+  .msme-contact-btn {
+    width: auto;
+    margin: 0 auto;
+  }
+
+  .msme-learn-more-content {
+    margin-bottom: 30px;
+  }
+
+  .msme-contact-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .msme-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .msme-banner-left {
+    min-height: 40vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .msme-banner-image {
+    min-height: 40vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .msme-banner-image::before {
+    z-index: 1;
+  }
+
+  .msme-image-overlay {
+    z-index: 2;
+  }
+
+  .msme-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 40px 30px;
+    background-color: #ed6d1d;
+    bottom: auto;
+  }
+
+  .msme-banner-title {
+    font-size: 2rem;
+  }
+
+  .msme-banner-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .msme-banner-description {
+    font-size: 0.9rem;
+  }
+
+  .msme-features-section {
+    padding: 60px 0;
+  }
+
+  .msme-features-container {
+    padding: 0 25px;
+  }
+
+  .msme-features-heading {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .msme-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .msme-banner-left {
+    min-height: 35vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .msme-banner-image {
+    min-height: 35vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .msme-banner-image::before {
+    z-index: 1;
+  }
+
+  .msme-image-overlay {
+    z-index: 2;
+  }
+
+  .msme-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 30px 20px;
+    background-color: #ed6d1d;
+    bottom: auto;
+  }
+
+  .msme-banner-title {
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+  }
+
+  .msme-banner-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .msme-banner-description {
+    font-size: 0.85rem;
+  }
+
+  .msme-features-section {
+    padding: 40px 0;
+  }
+
+  .msme-features-container {
+    padding: 0 20px;
+  }
+
+  .msme-features-heading {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .msme-features-list {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .msme-feature-item {
+    padding-bottom: 20px;
+  }
+
+  .msme-feature-title {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .msme-feature-description {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .msme-additional-features-section {
+    padding: 50px 0;
+  }
+
+  .msme-additional-features-container {
+    padding: 0 25px;
+  }
+
+  .msme-repayment-section {
+    padding: 50px 0;
+  }
+
+  .msme-repayment-container {
+    padding: 0 25px;
+  }
+
+  .msme-repayment-feature-title {
+    font-size: 1.2rem;
+  }
+
+  .msme-advantages-section {
+    padding: 50px 0;
+  }
+
+  .msme-advantages-container {
+    padding: 0 25px;
+  }
+
+  .msme-advantages-heading {
+    font-size: 2rem;
+  }
+
+  .msme-advantages-intro {
+    font-size: 1.1rem;
+  }
+
+  .msme-eligibility-section {
+    padding: 50px 0;
+  }
+
+  .msme-eligibility-container {
+    padding: 0 25px;
+  }
+
+  .msme-tabs {
+    margin-bottom: 30px;
+  }
+
+  .msme-tab {
+    font-size: 1rem;
+    padding: 15px 25px;
+  }
+
+  .msme-tab-content {
+    padding: 40px 25px;
+  }
+
+  .msme-learn-more-section {
+    padding: 30px 0;
+  }
+
+  .msme-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  .msme-learn-more-title {
+    font-size: 2rem;
+  }
+
+  .msme-learn-more-text {
+    font-size: 1.1rem;
+  }
+
+  .msme-contact-btn {
+    padding: 15px 35px;
+    font-size: 1rem;
+  }
+
+  .msme-additional-features-section {
+    padding: 40px 0;
+  }
+
+  .msme-additional-features-container {
+    padding: 0 20px;
+  }
+
+  .msme-additional-feature-card {
+    padding: 30px 20px;
+  }
+
+  .msme-additional-feature-title {
+    font-size: 1.5rem;
+  }
+
+  .msme-additional-feature-description {
+    font-size: 1rem;
+  }
+
+  .msme-repayment-section {
+    padding: 40px 0;
+  }
+
+  .msme-repayment-container {
+    padding: 0 20px;
+  }
+
+  .msme-repayment-feature-item {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .msme-repayment-icon {
+    font-size: 2rem;
+  }
+
+  .msme-repayment-feature-title {
+    font-size: 1.1rem;
+  }
+
+  .msme-repayment-feature-description {
+    font-size: 0.95rem;
+  }
+
+  .msme-advantages-section {
+    padding: 40px 0;
+  }
+
+  .msme-advantages-container {
+    padding: 0 20px;
+  }
+
+  .msme-advantages-heading {
+    font-size: 1.8rem;
+  }
+
+  .msme-advantages-intro {
+    font-size: 1rem;
+  }
+
+  .msme-advantage-text {
+    font-size: 1rem;
+  }
+
+  .msme-eligibility-section {
+    padding: 40px 0;
+  }
+
+  .msme-eligibility-container {
+    padding: 0 20px;
+  }
+
+  .msme-tabs {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+
+  .msme-tab {
+    width: 100%;
+    max-width: 280px;
+    margin-bottom: 10px;
+  }
+
+  .msme-tab.active::after {
+    width: 50%;
+    left: 25%;
+  }
+
+  .msme-tab-content {
+    padding: 30px 20px;
+  }
+
+  .msme-eligibility-list li {
+    font-size: 1rem;
+  }
+
+  .msme-documents-heading {
+    font-size: 1.5rem;
+  }
+
+  .msme-documents-list li {
+    font-size: 0.95rem;
+  }
+
+  .msme-learn-more-section {
+    padding: 25px 0;
+  }
+
+  .msme-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    border-radius: 15px;
+  }
+
+  .msme-learn-more-title {
+    font-size: 1.2rem;
+  }
+
+  .msme-learn-more-text {
+    font-size: 0.85rem;
+  }
+
+  .msme-contact-btn {
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    font-size: 0.8rem;
+  }
+
+  .msme-learn-more-text {
+    font-size: 1rem;
+  }
+
+  .msme-contact-btn {
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 0.95rem;
+  }
+}

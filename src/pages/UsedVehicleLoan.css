@@ -1,0 +1,920 @@
+/* Used Vehicle Loan Page Styles */
+.used-vehicle-loan-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.used-vehicle-loan-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 0;
+}
+
+.used-vehicle-loan-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Banner Section */
+.used-vehicle-banner {
+  position: relative;
+  width: 100%;
+}
+
+.vehicle-banner-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  min-height: 60vh;
+  overflow-x: hidden;
+}
+
+.vehicle-banner-left {
+  position: relative;
+  overflow: hidden;
+  width: 60%;
+  box-sizing: border-box;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vehicle-banner-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.vehicle-banner-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 48, 77, 0.7) 0%,
+    rgba(26, 48, 77, 0.7) 100%
+  );
+  z-index: 1;
+}
+
+.vehicle-image-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.vehicle-banner-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  line-height: 1.1;
+  font-family: "Arial", sans-serif;
+}
+
+.vehicle-banner-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ED6D1D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 60px;
+  padding-right: 60px;
+  width: 40%;
+  box-sizing: border-box;
+  height: 100%;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+.vehicle-banner-content {
+  text-align: left;
+  color: white;
+  width: 100%;
+  margin: 0;
+  align-self: center;
+}
+
+.vehicle-banner-subtitle {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  line-height: 1.2;
+  font-family: "Arial", sans-serif;
+}
+
+.vehicle-banner-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: white;
+  font-family: "Arial", sans-serif;
+}
+
+/* Features/Benefits Section */
+.vehicle-features-section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.vehicle-features-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.vehicle-features-heading {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vehicle-features-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.vehicle-features-image-wrapper {
+  width: 100%;
+  max-width: 90%;
+}
+
+.vehicle-features-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: none;
+  display: block;
+  object-fit: cover;
+}
+
+.vehicle-features-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.vehicle-feature-item {
+  background: transparent;
+  padding: 0;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #b0b0b0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.vehicle-feature-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.vehicle-feature-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+}
+
+.vehicle-feature-description {
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Eligibility and Documents Section */
+.vehicle-eligibility-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.vehicle-eligibility-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.vehicle-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 40px;
+  border-bottom: 2px solid #e0e0e0;
+  justify-content: center;
+}
+
+.vehicle-tab {
+  background: none;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333333;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vehicle-tab:hover {
+  color: #ed6d1d;
+}
+
+.vehicle-tab.active {
+  color: #ed6d1d;
+}
+
+.vehicle-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.vehicle-tab-content {
+  background: white;
+  padding: 60px 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.vehicle-sub-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+}
+
+.vehicle-sub-tab {
+  background: none;
+  border: none;
+  padding: 12px 25px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: none;
+  letter-spacing: 0.5px;
+}
+
+.vehicle-sub-tab:hover {
+  color: #ed6d1d;
+}
+
+.vehicle-sub-tab.active {
+  color: #ed6d1d;
+}
+
+.vehicle-sub-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -21px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.vehicle-nested-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+}
+
+.vehicle-nested-tab {
+  background: none;
+  border: none;
+  padding: 12px 25px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: none;
+  letter-spacing: 0.5px;
+}
+
+.vehicle-nested-tab:hover {
+  color: #ed6d1d;
+}
+
+.vehicle-nested-tab.active {
+  color: #ed6d1d;
+}
+
+.vehicle-nested-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -21px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #ed6d1d;
+}
+
+.vehicle-eligibility-text {
+  color: #1a1a1a;
+  line-height: 1.8;
+  font-size: 1.2rem;
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.vehicle-documents-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.vehicle-documents-card {
+  padding: 20px 0;
+}
+
+.vehicle-documents-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ed6d1d;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #ed6d1d;
+  padding-bottom: 15px;
+  display: inline-block;
+  line-height: 1.3;
+}
+
+.vehicle-documents-text {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.vehicle-documents-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vehicle-documents-list li {
+  color: #1a1a1a;
+  line-height: 1.8;
+  font-size: 1rem;
+  padding-left: 25px;
+  position: relative;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.vehicle-documents-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Learn More Section */
+.vehicle-learn-more-section {
+  padding: 30px 0;
+  background: #f8f9fa;
+}
+
+.vehicle-learn-more-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid #e9ecef;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.vehicle-learn-more-content {
+  flex: 1;
+}
+
+.vehicle-learn-more-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.vehicle-learn-more-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.vehicle-contact-btn {
+  background: linear-gradient(135deg, #ed6d1d 0%, #d45f18 100%);
+  color: white;
+  padding: 12px 32px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(237, 109, 29, 0.3);
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.vehicle-contact-btn:hover {
+  background: linear-gradient(135deg, #d45f18 0%, #c05515 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(237, 109, 29, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .vehicle-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .vehicle-banner-left {
+    width: 100%;
+    min-height: 50vh;
+    position: relative;
+  }
+
+  .vehicle-banner-image {
+    min-height: 50vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .vehicle-banner-image::before {
+    z-index: 1;
+  }
+
+  .vehicle-image-overlay {
+    z-index: 2;
+  }
+
+  .vehicle-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 60px 40px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .vehicle-banner-title {
+    font-size: 2.5rem;
+  }
+
+  .vehicle-banner-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .vehicle-features-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .vehicle-features-heading {
+    font-size: 2rem;
+  }
+
+  .vehicle-eligibility-section {
+    padding: 60px 0;
+  }
+
+  .vehicle-eligibility-container {
+    padding: 0 30px;
+  }
+
+  .vehicle-learn-more-section {
+    padding: 30px 0;
+  }
+
+  .vehicle-learn-more-container {
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 20px;
+  }
+
+  .vehicle-learn-more-content {
+    margin-bottom: 30px;
+  }
+
+  .vehicle-contact-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vehicle-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .vehicle-banner-left {
+    min-height: 40vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .vehicle-banner-image {
+    min-height: 40vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .vehicle-banner-image::before {
+    z-index: 1;
+  }
+
+  .vehicle-image-overlay {
+    z-index: 2;
+  }
+
+  .vehicle-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 40px 30px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .vehicle-banner-title {
+    font-size: 2rem;
+  }
+
+  .vehicle-banner-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .vehicle-banner-description {
+    font-size: 0.9rem;
+  }
+
+  .vehicle-banner-description {
+    font-size: 1rem;
+  }
+
+  .vehicle-features-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .vehicle-features-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .vehicle-features-section {
+    padding: 60px 0;
+  }
+
+  .vehicle-features-container {
+    padding: 0 25px;
+  }
+
+  .vehicle-features-heading {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vehicle-banner-container {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .vehicle-banner-left {
+    min-height: 35vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .vehicle-banner-image {
+    min-height: 35vh;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: block;
+  }
+
+  .vehicle-banner-image::before {
+    z-index: 1;
+  }
+
+  .vehicle-image-overlay {
+    z-index: 2;
+  }
+
+  .vehicle-banner-right {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 30px 20px;
+    background-color: #ED6D1D;
+    bottom: auto;
+  }
+
+  .vehicle-banner-title {
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+  }
+
+  .vehicle-banner-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .vehicle-banner-description {
+    font-size: 0.85rem;
+  }
+
+  .vehicle-features-section {
+    padding: 40px 0;
+  }
+
+  .vehicle-features-container {
+    padding: 0 20px;
+  }
+
+  .vehicle-features-heading {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .vehicle-features-list {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .vehicle-feature-item {
+    padding-bottom: 20px;
+  }
+
+  .vehicle-feature-title {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .vehicle-feature-description {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .vehicle-eligibility-section {
+    padding: 50px 0;
+  }
+
+  .vehicle-eligibility-container {
+    padding: 0 25px;
+  }
+
+  .vehicle-tabs {
+    margin-bottom: 30px;
+  }
+
+  .vehicle-tab {
+    font-size: 1rem;
+    padding: 15px 25px;
+  }
+
+  .vehicle-tab-content {
+    padding: 40px 25px;
+  }
+
+  .vehicle-eligibility-text {
+    font-size: 1.1rem;
+  }
+
+  .vehicle-sub-tabs {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+  }
+
+  .vehicle-sub-tab {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+
+  .vehicle-sub-tab.active::after {
+    bottom: -16px;
+  }
+
+  .vehicle-learn-more-section {
+    padding: 30px 0;
+  }
+
+  .vehicle-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  .vehicle-learn-more-title {
+    font-size: 2rem;
+  }
+
+  .vehicle-learn-more-text {
+    font-size: 1.1rem;
+  }
+
+  .vehicle-contact-btn {
+    padding: 15px 35px;
+    font-size: 1rem;
+  }
+
+  .vehicle-eligibility-section {
+    padding: 40px 0;
+  }
+
+  .vehicle-eligibility-container {
+    padding: 0 20px;
+  }
+
+  .vehicle-tabs {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+
+  .vehicle-tab {
+    width: 100%;
+    max-width: 280px;
+    margin-bottom: 10px;
+  }
+
+  .vehicle-tab.active::after {
+    width: 50%;
+    left: 25%;
+  }
+
+  .vehicle-tab-content {
+    padding: 30px 20px;
+  }
+
+  .vehicle-eligibility-text {
+    font-size: 1rem;
+  }
+
+  .vehicle-sub-tabs {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+  }
+
+  .vehicle-sub-tab {
+    width: 100%;
+    max-width: 250px;
+    padding: 12px 20px;
+  }
+
+  .vehicle-sub-tab.active::after {
+    width: 50%;
+    left: 25%;
+    bottom: -11px;
+  }
+
+  .vehicle-nested-tabs {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+  }
+
+  .vehicle-nested-tab {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 20px;
+  }
+
+  .vehicle-nested-tab.active::after {
+    width: 50%;
+    left: 25%;
+    bottom: -11px;
+  }
+
+  .vehicle-learn-more-section {
+    padding: 25px 0;
+  }
+
+  .vehicle-learn-more-container {
+    width: 90%;
+    padding: 25px 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    border-radius: 15px;
+  }
+
+  .vehicle-learn-more-title {
+    font-size: 1.2rem;
+  }
+
+  .vehicle-learn-more-text {
+    font-size: 0.85rem;
+  }
+
+  .vehicle-contact-btn {
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    font-size: 0.8rem;
+  }
+
+  .vehicle-learn-more-text {
+    font-size: 1rem;
+  }
+
+  .vehicle-contact-btn {
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 0.95rem;
+  }
+}
+
